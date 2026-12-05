@@ -29,7 +29,7 @@ scene.action(
       await ctx.deleteMessage();
 
       let txt = `💳 Karta orqali to'lov qilmoqchi bo'lsangiz \n
-    <b>Karta raqam</b>: <code>9860 1901 0384 7934</code>
+    <b>Karta raqam</b>: <code>9860 1201 4127 4528</code>
     <b>Kimni nomida</b>: Maruf Xudaykulov 👤
 
     💰 karta raqamlariga to'lov qilib chekni adminga yuboring ✅
